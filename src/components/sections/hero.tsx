@@ -16,6 +16,11 @@ const heroImages = [
   '/images/client/1c5hd_OVq2UnULDeYQXK7MnTUHYuOE8vI_DSC05801.jpg',
   '/images/client/16YUubuFQ0ZQ_OgGHcCAslsD4iNCsiMPM_BB_(12).jpg',
   '/images/client/1AoQ_f2Y4AzfAOXGnahBljZRh1s6XzraZ_DSC05828.jpg',
+  // New Wedding Additions
+  '/images/client/1gSBrueeIOGPaTG6-jYQj5kTwrv8aUexr_DSC07008.jpg',
+  '/images/client/1Cwah-nhKV3wV1JfskvrY7CZfwQrz0LFW_DSC07024.jpg',
+  '/images/client/11gFgqF1pwbxe22I4vVF_Ac5vATs9-6-v_DSC07167.jpg',
+  '/images/client/1Mj5plVsQ7JVLNzkHt2oLJNpX0Ej-N1_p_DSC07544.jpg',
 ];
 
 const categoryList = [

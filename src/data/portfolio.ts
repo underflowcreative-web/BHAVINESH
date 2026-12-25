@@ -22,7 +22,7 @@ export const categories: Category[] = [
     "name": "Weddings",
     "description": "Cinematic wedding stories capturing sacred rituals, raw emotion, and timeless elegance across Kerala and worldwide.",
     "coverImage": "/images/client/14R2vD3rQ8OkgdM2uReQ1pj1EL0pwAxD6__DSC5007.JPG",
-    "count": 25
+    "count": 90
   },
   {
     "slug": "engagement",
@@ -3439,5 +3439,590 @@ export const portfolioImages: PortfolioImage[] = [
     "featured": false,
     "width": 1600,
     "height": 1067
+  },
+  {
+    "id": "photo-374",
+    "src": "/images/client/1erDUWMx8fnnjz8Tazg0wNe3RnGLo-yoD_DSC06748.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 26",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-375",
+    "src": "/images/client/1LMiTos7ZiRLdR0gASgsAXrh425mk9qa3_DSC06751.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 27",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-376",
+    "src": "/images/client/1M3eStaSVyFOEb2e3eb2kQm-NQGYK-9DH_DSC06778.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 28",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-377",
+    "src": "/images/client/1bvgucZjWFMLHVYmAE6-hD9LgZjk4VSWG_DSC06790.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 29",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-378",
+    "src": "/images/client/1KFMvwaQIf5qX2w4C7Y1LtwjL_CL1iGz9_DSC06799.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 30",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-379",
+    "src": "/images/client/1sZx9k9ZbZcb-1JMtKx3YNBENFT56wIV9_DSC06810.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 31",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-380",
+    "src": "/images/client/1YLlMBys2ziuVMR3HPTm_1X5YUlwNf2yC_DSC06826.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 32",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-381",
+    "src": "/images/client/1hF5KNa_vYRv9qthwAtbWstXSDpQ70GDh_DSC06833.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 33",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-382",
+    "src": "/images/client/1JSDQiU5sNtkzjUl3KUTe5ScdpXfxP_BK_DSC06842.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 34",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-383",
+    "src": "/images/client/1DVgupGkXvaKuobU-AXecvZFh0j1axpgx_DSC06847.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 35",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-384",
+    "src": "/images/client/16wg2K2Urt6dxCu0K4z6g-ixsKeMk9BUQ_DSC06852.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 36",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-385",
+    "src": "/images/client/1K3A77RAsRNHG_8n42HG8I0sr8tWrYb2q_DSC06867.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 37",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-386",
+    "src": "/images/client/1ju5sCvh-SLXyQPvb99GdhTp_N3Jk9qE7_DSC06882.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 38",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-387",
+    "src": "/images/client/1IIX-FRmMfBag_f84h3H7ZRaNMy1CW_F5_DSC06887.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 39",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-388",
+    "src": "/images/client/17FMJpScSOafzlfJe94qMtjvnEYMD2Ax8_DSC06892.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 40",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-389",
+    "src": "/images/client/1gdd6N8L5tYF_SBTP6HFFU6O08-F49AJS_DSC06899.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 41",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-390",
+    "src": "/images/client/19BkS2XQ1cq62KgU0NdZbwxmkmlUnSZtZ_DSC06927.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 42",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-391",
+    "src": "/images/client/1L3j0qkc7K604aPKbNAqVVrRSHsSsUXjc_DSC06945.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 43",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-392",
+    "src": "/images/client/1aJi0s1jqLyjPj0XoLF7loDToCEt6R_Ni_DSC06947.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 44",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-393",
+    "src": "/images/client/1u0_tWw8PbtroDDpFJN-7xlMgRhDq_AOI_DSC06952.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 45",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-394",
+    "src": "/images/client/1wID00kD_9Qu5_vplhgZpx53RwvT3n98p_DSC06958.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 46",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-395",
+    "src": "/images/client/1zyOa3SgDOjUuXjG5QZsMNbGmQkgqsswW_DSC06963.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 47",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-396",
+    "src": "/images/client/1IAPrjO4VjvNIrb7L4f4lfu87BIGJYwhr_DSC06966.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 48",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-397",
+    "src": "/images/client/1kM_tqlEThSDJE-UxThXLtK-wRdcLv7KY_DSC06971.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 49",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-398",
+    "src": "/images/client/1pbyvFXJf2JIsqw9Ec58sGPpErRTKevfZ_DSC06999.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 50",
+    "category": "weddings",
+    "featured": true,
+    "width": 2400,
+    "height": 1600
+  },
+  {
+    "id": "photo-399",
+    "src": "/images/client/1gSBrueeIOGPaTG6-jYQj5kTwrv8aUexr_DSC07008.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 51",
+    "category": "weddings",
+    "featured": true,
+    "width": 2400,
+    "height": 1600
+  },
+  {
+    "id": "photo-400",
+    "src": "/images/client/1Cwah-nhKV3wV1JfskvrY7CZfwQrz0LFW_DSC07024.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 52",
+    "category": "weddings",
+    "featured": true,
+    "width": 2400,
+    "height": 1600
+  },
+  {
+    "id": "photo-401",
+    "src": "/images/client/1oQPUuAaBpcyAUIwLu8fCTimA2W7pottm_DSC07034.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 53",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-402",
+    "src": "/images/client/1xM4j4q3kwiwe1iGKn6pYYNN_gKllWbyw_DSC07044.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 54",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-403",
+    "src": "/images/client/1SLRAddsTnwWibz3yIM1a5RzDpfRndqUG_DSC07048.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 55",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-404",
+    "src": "/images/client/1sfNwdmPR3uHiQJZMtZ6Ab1lgs9Xz3W_R_DSC07050.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 56",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-405",
+    "src": "/images/client/1j-GgpRUfiEWO8SBIVrk0kXAyC7rB7TQU_DSC07056.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 57",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-406",
+    "src": "/images/client/1Yt6CW2GVcNtG9oBLsVFfzPoNuIMJAjyN_DSC07059.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 58",
+    "category": "weddings",
+    "featured": false,
+    "width": 2400,
+    "height": 1600
+  },
+  {
+    "id": "photo-407",
+    "src": "/images/client/1y2ZoPaRj64eA4ppoNvqV1gCNDOeGvCM5_DSC07061.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 59",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-408",
+    "src": "/images/client/1Zzih2NqTpN66zEC97zcZYxY1zTSBwBS0_DSC07068.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 60",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-409",
+    "src": "/images/client/1PXiUK3hA2deR6bNGjaFViqIdCrf78_Wx_DSC07081.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 61",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-410",
+    "src": "/images/client/1Ki5l8PqwA_lwoCGGqJasAhc7r-_EK1bm_DSC07092.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 62",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-411",
+    "src": "/images/client/1in51GpYNUyn_de6B9HgTEZ0Hbn4t2z1o_DSC07098.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 63",
+    "category": "weddings",
+    "featured": false,
+    "width": 2400,
+    "height": 1600
+  },
+  {
+    "id": "photo-412",
+    "src": "/images/client/1TWs84AuO7QPwZfYuhN_n0rxlH_jsS4g3_DSC07100.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 64",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-413",
+    "src": "/images/client/1gciFSMD_cHfkc5fZqHdj0QmT3NGZKJKP_DSC07128.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 65",
+    "category": "weddings",
+    "featured": false,
+    "width": 1693,
+    "height": 2400
+  },
+  {
+    "id": "photo-414",
+    "src": "/images/client/1U0K5GiviIBWIm5yo3Vfzq1Olpt0nSHIN_DSC07136.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 66",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-415",
+    "src": "/images/client/11gFgqF1pwbxe22I4vVF_Ac5vATs9-6-v_DSC07167.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 67",
+    "category": "weddings",
+    "featured": true,
+    "width": 2400,
+    "height": 1600
+  },
+  {
+    "id": "photo-416",
+    "src": "/images/client/1hHLPep4KKlxA05kY9-5CeTuBRfV73XWF_DSC07177.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 68",
+    "category": "weddings",
+    "featured": true,
+    "width": 2400,
+    "height": 1600
+  },
+  {
+    "id": "photo-417",
+    "src": "/images/client/1j3bxoJMfUBxSw9fQ_PHklGa772uw1UlJ_DSC07209.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 69",
+    "category": "weddings",
+    "featured": false,
+    "width": 2400,
+    "height": 1600
+  },
+  {
+    "id": "photo-418",
+    "src": "/images/client/1LlwYhhIo7RKvrwzoa5GiyggGRQ0b0VdG_DSC07224_1.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 70",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-419",
+    "src": "/images/client/1GJNB0B-0YvqgiAegGRCXBVeCV-bNAHnd_DSC07245.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 71",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-420",
+    "src": "/images/client/1Km4ts8_RaWqjCyqLm0eBepLsggETMB66_DSC07358.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 72",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-421",
+    "src": "/images/client/1amAzq4fvpLIsIDiiRzUxyPXt_vj4tsvk_DSC07364.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 73",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-422",
+    "src": "/images/client/1uDt5LBaToh7R-dpZpMd1ASNOZzhlTzhO_DSC07421.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 74",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-423",
+    "src": "/images/client/1X7NeaQJholJLc7HVbh4drwNObtvSyzxd_DSC07461.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 75",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-424",
+    "src": "/images/client/1iLOCrD9frKSJTk63FqhNIHKPMqDWkh6y_DSC07490.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 76",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-425",
+    "src": "/images/client/1Mj5plVsQ7JVLNzkHt2oLJNpX0Ej-N1_p_DSC07544.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 77",
+    "category": "weddings",
+    "featured": true,
+    "width": 2400,
+    "height": 1600
+  },
+  {
+    "id": "photo-426",
+    "src": "/images/client/1KB3yfTU0oEVVYoWCetjhfPVVsKM_BfTj_DSC07641.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 78",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-427",
+    "src": "/images/client/1ABvjmFu4Pmmt1OMBUHitRvp0HjYWn4nm_DSC07649.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 79",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-428",
+    "src": "/images/client/1IqQ0AAslDRJMgeVOLASf6ZB-abQe_9cT_DSC07660.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 80",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-429",
+    "src": "/images/client/1AZ6sJWKpcY6HzC4Pdw672R4LCXo3B0xk_DSC07800.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 81",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-430",
+    "src": "/images/client/1peDPKBXdl0ndOmqpo1zMj5hGNR2NXITL_DSC07813.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 82",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-431",
+    "src": "/images/client/1QC8NwaiuGHviEKhyekVZ3Bwlzc8_aW0M_DSC07819.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 83",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-432",
+    "src": "/images/client/1_JVlCWg-KlmboofDduJiqRdO4v8LoF6w_DSC07826.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 84",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-433",
+    "src": "/images/client/1RwQ-2lrq2hpNQSzesiJh0biDPV_fCVrW_DSC07833.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 85",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-434",
+    "src": "/images/client/1hGWkS93ZPVapwwWwUbP9cbtplqkQxL3j_DSC07846.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 86",
+    "category": "weddings",
+    "featured": false,
+    "width": 1600,
+    "height": 2400
+  },
+  {
+    "id": "photo-435",
+    "src": "/images/client/1RfUm5ffIpIvxV4ZOsg4H-AuX3g7N3oag_DSC07862.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 87",
+    "category": "weddings",
+    "featured": false,
+    "width": 2400,
+    "height": 1600
+  },
+  {
+    "id": "photo-436",
+    "src": "/images/client/1HzD9Kub0ni9CIgIWrWKnyKWgEZ_xp_FK_DSC07879.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 88",
+    "category": "weddings",
+    "featured": false,
+    "width": 2400,
+    "height": 1600
+  },
+  {
+    "id": "photo-437",
+    "src": "/images/client/15QRgTsSu4U5BIJvpFIGqtY-9UYp4hmjO_DSC07904.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 89",
+    "category": "weddings",
+    "featured": false,
+    "width": 2400,
+    "height": 1600
+  },
+  {
+    "id": "photo-438",
+    "src": "/images/client/1DWSPkUQJrkYnfByy2xNprt37NuNekyCr_DSC07912.jpg",
+    "alt": "Bhavinesh Bharathan Photography - Wedding Story 90",
+    "category": "weddings",
+    "featured": false,
+    "width": 2400,
+    "height": 1600
   }
 ];
