@@ -34,7 +34,7 @@ export default function Home() {
 
       <Testimonials />
 
-      <SectionDivider variant="number" content="05" />
+      <SectionDivider variant="number" content="06" />
 
       <Collections />
 

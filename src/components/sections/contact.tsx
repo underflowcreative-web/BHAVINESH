@@ -1,9 +1,16 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ScrollReveal } from '@/components/scroll-reveal';
 import { useCursor } from '@/hooks/use-cursor';
+import { collectionsData, preWeddingCard } from '@/data/collections';
+
+const PACKAGE_OPTIONS = [
+  ...collectionsData.map((c) => c.title),
+  preWeddingCard.title,
+  'Undecided / Custom Consultation',
+];
 
 // ============================================================================
 // WEB3FORMS ACCESS KEY CONFIGURATION
@@ -15,11 +22,14 @@ const WEB3FORMS_ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || '5e
 export function Contact() {
   const { setCursorVariant } = useCursor();
   const [customKey, setCustomKey] = useState('');
+  const packageSelectRef = useRef<HTMLSelectElement>(null);
+  const [packageHighlight, setPackageHighlight] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
     email: '',
     eventType: '',
+    selectedPackage: '',
     eventDate: '',
     location: '',
     message: '',
@@ -42,6 +52,7 @@ export function Contact() {
   };
 
   useEffect(() => {
+    let timer: number | undefined;
     const handleCollectionSelection = (e: Event) => {
       const customEvent = e as CustomEvent<{ collectionTitle: string; eventType: string }>;
       if (customEvent.detail) {
@@ -49,13 +60,22 @@ export function Contact() {
         setFormData((prev) => ({
           ...prev,
           eventType: eventType || prev.eventType,
-          message: `[Interested in: ${collectionTitle}]\n${prev.message || ''}`,
+          selectedPackage: collectionTitle || prev.selectedPackage,
         }));
+        setPackageHighlight(true);
+        window.clearTimeout(timer);
+        timer = window.setTimeout(() => setPackageHighlight(false), 2000);
+        window.setTimeout(() => {
+          packageSelectRef.current?.focus({ preventScroll: true });
+        }, 450);
       }
     };
 
     window.addEventListener('select-collection-enquiry', handleCollectionSelection);
-    return () => window.removeEventListener('select-collection-enquiry', handleCollectionSelection);
+    return () => {
+      window.removeEventListener('select-collection-enquiry', handleCollectionSelection);
+      window.clearTimeout(timer);
+    };
   }, []);
 
   const activeAccessKey = customKey.trim() || WEB3FORMS_ACCESS_KEY;
@@ -93,6 +113,7 @@ export function Contact() {
           phone: formData.phone,
           email: formData.email,
           event_type: formData.eventType,
+          selected_package: formData.selectedPackage || 'Not specified',
           event_date: formData.eventDate,
           location: formData.location,
           message: formData.message || 'No additional details provided.',
@@ -108,6 +129,7 @@ export function Contact() {
           phone: '',
           email: '',
           eventType: '',
+          selectedPackage: '',
           eventDate: '',
           location: '',
           message: '',
@@ -132,7 +154,7 @@ export function Contact() {
         <ScrollReveal>
           <div className="mb-10 sm:mb-16 md:mb-20 space-y-3 sm:space-y-4">
             <span className="text-label text-bronze tracking-[0.25em] uppercase text-xs font-semibold">
-              Seamless Online Enquiry
+              08 / Book & Enquire
             </span>
             <h2 className="text-section-title text-white font-display">
               Let's Create<br />
@@ -340,6 +362,38 @@ export function Contact() {
                       </div>
                     </ScrollReveal>
                   </div>
+
+                  {/* Preferred Package / Collection */}
+                  <ScrollReveal delay={0.65}>
+                    <div className="flex flex-col gap-1.5 sm:gap-2">
+                      <label
+                        htmlFor="enq-package"
+                        className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading"
+                      >
+                        Preferred Package / Collection
+                      </label>
+                      <select
+                        ref={packageSelectRef}
+                        id="enq-package"
+                        name="selectedPackage"
+                        disabled={status === 'submitting'}
+                        value={formData.selectedPackage}
+                        onChange={handleChange}
+                        className={`form-input w-full bg-transparent border-b pb-2.5 sm:pb-3 text-white focus:outline-none focus:border-bronze transition-colors appearance-none cursor-pointer text-base disabled:opacity-50 min-h-[44px] ${
+                          packageHighlight ? 'border-bronze bg-bronze/10' : 'border-white/20'
+                        }`}
+                      >
+                        <option value="" className="bg-secondary text-stone">
+                          Select a Package (Optional)
+                        </option>
+                        {PACKAGE_OPTIONS.map((pkg) => (
+                          <option key={pkg} value={pkg} className="bg-secondary text-white">
+                            {pkg}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+                  </ScrollReveal>
 
                   {/* Vision & Additional Details */}
                   <ScrollReveal delay={0.7}>

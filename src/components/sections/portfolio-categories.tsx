@@ -20,6 +20,9 @@ export function PortfolioCategories() {
     <section id="categories" className="section-padding editorial-gap bg-primary">
       <ScrollReveal>
         <div className="mb-12 sm:mb-20 md:mb-32">
+          <span className="text-label text-bronze tracking-[0.25em] uppercase text-[10px] sm:text-xs font-semibold mb-2 sm:mb-3 block">
+            03 / Collections
+          </span>
           <h2 className="text-section-title">
             <span className="block">Explore</span>
             <span className="block text-stone">Categories</span>

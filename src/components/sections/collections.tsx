@@ -16,7 +16,8 @@ export function Collections() {
 
     const contactElem = document.getElementById('contact');
     if (contactElem) {
-      contactElem.scrollIntoView({ behavior: 'smooth' });
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      contactElem.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
     }
   };
 
@@ -39,7 +40,7 @@ export function Collections() {
         <div className="relative mb-12 sm:mb-20 md:mb-36 max-w-5xl">
           <div className="flex items-center gap-3 sm:gap-4 mb-3 sm:mb-4">
             <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.3em] sm:tracking-[0.35em] font-heading font-semibold text-[#8B7355]">
-              04 / CURATED EXPERIENCES
+              06 / Curated Packages
             </span>
             <div className="h-[1px] w-12 sm:w-20 bg-[#8B7355]/40" />
           </div>

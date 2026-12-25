@@ -26,7 +26,7 @@ export function FAQ() {
           <div className="mb-10 sm:mb-16 md:mb-24 flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6">
             <div>
               <span className="text-label text-bronze tracking-[0.25em] uppercase text-xs font-semibold mb-2 sm:mb-3 block">
-                Information & Inquiry
+                07 / Frequently Asked
               </span>
               <h2 className="text-section-title">
                 <span className="block text-white font-display">Frequently</span>

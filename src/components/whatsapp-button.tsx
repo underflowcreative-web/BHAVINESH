@@ -6,18 +6,8 @@ import { useCursor } from '@/hooks/use-cursor';
 
 const PHONE_NUMBER = '919544885698';
 
-const PREFILLED_MESSAGE = `Hello Bhavinesh,
-
-I came across your website and I'm interested in your photography services.
-
-Name: 
-Event Type: 
-Event Date: 
-Location: 
-
-I'd like to know your availability and packages.
-
-Looking forward to hearing from you.`;
+const PREFILLED_MESSAGE =
+  'Hi Bhavinesh, I visited your website and would love to enquire about wedding photography. Please share your availability and package details.';
 
 export function WhatsAppButton() {
   const [visible, setVisible] = useState(false);
@@ -50,7 +40,7 @@ export function WhatsAppButton() {
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.8, y: 20 }}
           transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-          className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 md:bottom-8 md:right-8 z-[800] flex items-center group"
+          className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-[max(1rem,env(safe-area-inset-right))] sm:bottom-6 sm:right-6 md:bottom-8 md:right-8 z-[800] flex items-center group"
           onMouseEnter={() => {
             setIsHovered(true);
             setCursorVariant('button');

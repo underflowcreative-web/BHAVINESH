@@ -20,7 +20,7 @@ export function Testimonials() {
         <ScrollReveal>
           <div className="mb-10 sm:mb-16 md:mb-24 text-center max-w-3xl mx-auto space-y-3 sm:space-y-4">
             <span className="text-label text-bronze tracking-[0.25em] uppercase text-xs font-semibold">
-              Client Endorsements & Reviews
+              05 / Testimonials
             </span>
             <h2 className="text-section-title">
               <span className="block text-white font-display">Kind Words &</span>

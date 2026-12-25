@@ -16,11 +16,16 @@ export default function CategoryPage() {
   const category = categories.find((c) => c.slug === slug);
   const images = portfolioImages.filter((img) => img.category === slug);
 
+  const INITIAL_BATCH = 24;
+  const [visibleCount, setVisibleCount] = useState(INITIAL_BATCH);
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState(0);
   const { setCursorVariant } = useCursor();
 
-  const handleMouseMove = useCallback((e: React.MouseEvent<HTMLDivElement>) => {
+  const visibleImages = images.slice(0, visibleCount);
+  const hasMore = visibleCount < images.length;
+
+  const handleMouseMove = useCallback((e: React.MouseEvent<HTMLElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
     const x = e.clientX - rect.left;
     const y = e.clientY - rect.top;
@@ -80,31 +85,57 @@ export default function CategoryPage() {
       {/* Masonry Gallery */}
       <section className="section-padding editorial-gap">
         <div className="columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-2.5 sm:gap-3 md:gap-4">
-          {images.map((image, index) => (
-            <ScrollReveal key={image.id} delay={Math.min(index * 0.05, 0.4)}>
-              <div
-                className="portfolio-image-wrapper mb-2.5 sm:mb-3 md:mb-4 break-inside-avoid rounded-sm"
+          {visibleImages.map((image, index) => (
+            <ScrollReveal key={image.id} delay={Math.min((index % INITIAL_BATCH) * 0.03, 0.25)}>
+              <button
+                type="button"
+                className="portfolio-image-wrapper block w-full text-left mb-2.5 sm:mb-3 md:mb-4 break-inside-avoid rounded-sm bg-secondary focus:outline-none focus-visible:ring-1 focus-visible:ring-[#8B7355]"
                 onClick={() => openLightbox(index)}
                 onMouseMove={handleMouseMove}
+                aria-label={`View ${image.alt}`}
               >
                 <motion.img
                   src={image.src}
                   alt={image.alt}
+                  width={image.width}
+                  height={image.height}
                   className="w-full object-cover"
                   style={{
                     height: index % 3 === 0 ? "380px" : index % 3 === 1 ? "280px" : "320px",
                   }}
-                  loading="lazy"
+                  loading={index < 4 ? "eager" : "lazy"}
+                  decoding="async"
                   whileHover={{ scale: 1.02 }}
-                  transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+                  transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
                 />
-                <span className="view-badge">VIEW</span>
+                <span className="view-badge" aria-hidden="true">VIEW</span>
                 <div className="portfolio-image-label">
                   <span className="text-label text-[#e8e4df]">{category.name}</span>
                 </div>
-              </div>
+              </button>
             </ScrollReveal>
           ))}
+        </div>
+
+        <div className="mt-10 sm:mt-14 flex flex-col items-center gap-4">
+          <p className="text-[11px] uppercase tracking-[0.22em] font-heading text-stone/60">
+            Showing <span className="text-[#e8e4df]">{visibleImages.length}</span> of{" "}
+            <span className="text-[#e8e4df]">{images.length}</span> photographs
+          </p>
+          {hasMore && (
+            <button
+              type="button"
+              onClick={() => setVisibleCount((prev) => Math.min(prev + INITIAL_BATCH, images.length))}
+              onMouseEnter={() => setCursorVariant("button")}
+              onMouseLeave={() => setCursorVariant("default")}
+              className="uppercase tracking-[0.22em] font-heading text-xs border border-[#8B7355]/55 bg-[#8B7355]/10 hover:bg-[#8B7355] text-[#e8e4df] hover:text-white px-8 py-3.5 transition-all duration-300 rounded-sm inline-flex items-center gap-3 min-h-[46px] cursor-pointer focus:outline-none focus-visible:ring-1 focus-visible:ring-[#8B7355]"
+            >
+              <span>Load More Photographs</span>
+              <span className="text-[10px] font-mono opacity-80">
+                (+{Math.min(INITIAL_BATCH, images.length - visibleImages.length)})
+              </span>
+            </button>
+          )}
         </div>
       </section>
 
@@ -144,7 +175,7 @@ export default function CategoryPage() {
 
       {/* Lightbox */}
       <Lightbox
-        images={images.map((img) => ({ src: img.src, alt: img.alt }))}
+        images={images.map((img) => ({ src: img.src, alt: img.alt, caption: img.alt }))}
         initialIndex={lightboxIndex}
         isOpen={lightboxOpen}
         onClose={() => setLightboxOpen(false)}
