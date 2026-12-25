@@ -20,7 +20,7 @@ export const collectionsData: CollectionItem[] = [
     team: ['1 Still Photographer', '1 Candid Photographer'],
     includes: ['Premium Wedding Album'],
     image: '/images/client/1ljbELOPGq4p821MRMbu0H9_b3RQTnsL8__DSC1373.JPG',
-    ctaText: 'Enquire About This Collection',
+    ctaText: 'Enquire about this collection',
     eventTypeOption: 'Wedding',
   },
   {
@@ -30,7 +30,7 @@ export const collectionsData: CollectionItem[] = [
     team: ['1 Still Photographer', '1 Videographer'],
     includes: ['20-minute Cinematic Film', 'Instagram Reel', 'Optional Drone Coverage'],
     image: '/images/client/1OPiohkC-39652qDD_ez43SHW1HZ0zl3r_DSC01064.jpg',
-    ctaText: 'Enquire About This Collection',
+    ctaText: 'Enquire about this collection',
     eventTypeOption: 'Wedding',
   },
   {
@@ -45,7 +45,7 @@ export const collectionsData: CollectionItem[] = [
       'Optional Drone Coverage',
     ],
     image: '/images/client/11nIs1YZf75lnXDlwRCOq4EouKxNEw_Sm__DSC4308-2.JPG',
-    ctaText: 'Enquire About This Collection',
+    ctaText: 'Enquire about this collection',
     eventTypeOption: 'Wedding',
   },
   {
@@ -62,7 +62,7 @@ export const collectionsData: CollectionItem[] = [
       'Premium Wedding Albums',
     ],
     image: '/images/client/16E9CENfCEoCsCZ05I3dkHSEoBWD9Vwo2_DSC01056.jpg',
-    ctaText: 'Enquire About This Collection',
+    ctaText: 'Enquire about this collection',
     eventTypeOption: 'Wedding',
   },
   {
@@ -82,7 +82,7 @@ export const collectionsData: CollectionItem[] = [
       'QR Photo Sharing',
     ],
     image: '/images/client/1_aXNQANoYnjoj1i8oFeFK8kD0jv-321r_DSC01176.jpg',
-    ctaText: 'Build Your Custom Collection',
+    ctaText: 'Build your custom collection',
     eventTypeOption: 'Commercial Campaign',
   },
 ];
@@ -97,6 +97,6 @@ export const preWeddingCard = {
     'Raw Files Delivered via Google Drive',
   ],
   image: '/images/client/1ufMZu8uTd8AnpOfDf7Ht71QfQZfXHo2x_DSC03059.JPG',
-  ctaText: 'Book a Pre-Wedding Consultation',
+  ctaText: 'Book a pre-wedding consultation',
   eventTypeOption: 'Pre-Wedding',
 };

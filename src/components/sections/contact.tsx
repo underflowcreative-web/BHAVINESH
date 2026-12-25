@@ -242,10 +242,11 @@ export function Contact() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
                     <ScrollReveal delay={0.1}>
                       <div className="flex flex-col gap-1.5 sm:gap-2">
-                        <label className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
+                        <label htmlFor="enq-name" className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
                           Full Name *
                         </label>
                         <input
+                          id="enq-name"
                           type="text"
                           name="name"
                           required
@@ -260,10 +261,11 @@ export function Contact() {
 
                     <ScrollReveal delay={0.2}>
                       <div className="flex flex-col gap-1.5 sm:gap-2">
-                        <label className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
+                        <label htmlFor="enq-phone" className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
                           Phone Number *
                         </label>
                         <input
+                          id="enq-phone"
                           type="tel"
                           name="phone"
                           required
@@ -281,10 +283,11 @@ export function Contact() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
                     <ScrollReveal delay={0.3}>
                       <div className="flex flex-col gap-1.5 sm:gap-2">
-                        <label className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
+                        <label htmlFor="enq-email" className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
                           Email Address *
                         </label>
                         <input
+                          id="enq-email"
                           type="email"
                           name="email"
                           required
@@ -299,10 +302,11 @@ export function Contact() {
 
                     <ScrollReveal delay={0.4}>
                       <div className="flex flex-col gap-1.5 sm:gap-2">
-                        <label className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
+                        <label htmlFor="enq-location" className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
                           Event Location / City *
                         </label>
                         <input
+                          id="enq-location"
                           type="text"
                           name="location"
                           required
@@ -320,10 +324,11 @@ export function Contact() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
                     <ScrollReveal delay={0.5}>
                       <div className="flex flex-col gap-1.5 sm:gap-2">
-                        <label className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
+                        <label htmlFor="enq-event-type" className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
                           Event Type *
                         </label>
                         <select
+                          id="enq-event-type"
                           name="eventType"
                           required
                           disabled={status === 'submitting'}
@@ -347,10 +352,11 @@ export function Contact() {
 
                     <ScrollReveal delay={0.6}>
                       <div className="flex flex-col gap-1.5 sm:gap-2">
-                        <label className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
+                        <label htmlFor="enq-event-date" className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
                           Event Date *
                         </label>
                         <input
+                          id="enq-event-date"
                           type="date"
                           name="eventDate"
                           required
@@ -398,10 +404,11 @@ export function Contact() {
                   {/* Vision & Additional Details */}
                   <ScrollReveal delay={0.7}>
                     <div className="flex flex-col gap-1.5 sm:gap-2">
-                      <label className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
+                      <label htmlFor="enq-message" className="text-[10px] uppercase tracking-[0.2em] text-stone font-heading">
                         Vision & Additional Details
                       </label>
                       <textarea
+                        id="enq-message"
                         name="message"
                         rows={4}
                         disabled={status === 'submitting'}
@@ -431,6 +438,11 @@ export function Contact() {
                     </motion.div>
                   )}
 
+                  {/* Privacy Note */}
+                  <p className="text-[11px] font-body text-stone/65 leading-relaxed">
+                    By submitting this form, you agree that our team may use these details solely to respond to your photography enquiry.
+                  </p>
+
                   {/* Single Web3Forms Submit Button */}
                   <ScrollReveal delay={0.8}>
                     <button
@@ -438,7 +450,7 @@ export function Contact() {
                       disabled={status === 'submitting'}
                       onMouseEnter={() => setCursorVariant('button')}
                       onMouseLeave={() => setCursorVariant('default')}
-                      className="mt-2 sm:mt-4 w-full py-4 sm:py-5 px-6 sm:px-8 bg-bronze hover:bg-bronze/80 text-white font-heading text-xs tracking-[0.2em] sm:tracking-[0.25em] uppercase font-semibold transition-all duration-300 shadow-[0_0_25px_rgba(139,115,85,0.3)] hover:shadow-[0_0_35px_rgba(139,115,85,0.5)] flex items-center justify-center gap-3 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed min-h-[50px]"
+                      className="mt-2 sm:mt-4 w-full py-4 sm:py-5 px-6 sm:px-8 bg-bronze hover:bg-bronze/80 text-white font-heading text-xs sm:text-[13px] tracking-[0.14em] font-semibold transition-all duration-300 shadow-[0_0_25px_rgba(139,115,85,0.3)] hover:shadow-[0_0_35px_rgba(139,115,85,0.5)] flex items-center justify-center gap-3 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed min-h-[50px]"
                     >
                       {status === 'submitting' ? (
                         <>
@@ -446,10 +458,10 @@ export function Contact() {
                             <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
                             <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
                           </svg>
-                          <span>Submitting Enquiry...</span>
+                          <span>Submitting enquiry...</span>
                         </>
                       ) : (
-                        <span>Submit Enquiry</span>
+                        <span>Submit enquiry</span>
                       )}
                     </button>
                   </ScrollReveal>
@@ -464,7 +476,7 @@ export function Contact() {
               <div className="space-y-3 sm:space-y-4">
                 <h3 className="text-editorial text-white text-2xl sm:text-3xl font-display">Get In Touch Directly</h3>
                 <p className="text-body-lg text-stone text-xs sm:text-base">
-                  Available for assignments in Kerala, India and worldwide destination locations. Let's discuss your celebration.
+                  Available for assignments in Kerala, across India, and at destinations worldwide. Let's discuss your celebration.
                 </p>
               </div>
             </ScrollReveal>

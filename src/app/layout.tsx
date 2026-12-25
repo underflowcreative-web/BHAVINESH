@@ -38,9 +38,13 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Bhavinesh Bharathan Photography | Luxury Wedding & Commercial Photographer in Kerala",
+  metadataBase: new URL("https://www.bhavineshbharathan.com"),
+  alternates: {
+    canonical: "/",
+  },
+  title: "Bhavinesh Bharathan Photography | Luxury Wedding & Commercial Photography Team in Kerala",
   description:
-    "Bhavinesh Bharathan is a luxury wedding and commercial photographer based in Kerala, India. Specializing in cinematic wedding photography, model portfolios, commercial campaigns, and drone cinematography.",
+    "Bhavinesh Bharathan and team specialize in cinematic wedding photography, pre-wedding stories, commercial campaigns, and drone cinematography in Kerala, across India, and at destinations worldwide.",
   keywords: [
     "Wedding Photographer Kerala",
     "Luxury Wedding Photography Kerala",
@@ -54,15 +58,25 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Bhavinesh Bharathan Photography",
-    description: "Luxury Wedding & Commercial Photographer based in Kerala",
+    description: "Wedding & commercial photography and filmmaking team in Kerala, across India, and worldwide.",
+    url: "https://www.bhavineshbharathan.com",
     type: "website",
     locale: "en_IN",
     siteName: "Bhavinesh Bharathan Photography",
+    images: [
+      {
+        url: "/images/client/1gSBrueeIOGPaTG6-jYQj5kTwrv8aUexr_DSC07008.jpg",
+        width: 2400,
+        height: 1600,
+        alt: "Wedding couple in traditional Kerala attire framed by Kathakali and Mohiniyattam performers under lush trees",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Bhavinesh Bharathan Photography",
-    description: "Luxury Wedding & Commercial Photographer based in Kerala",
+    description: "Wedding & commercial photography and filmmaking team in Kerala, across India, and worldwide.",
+    images: ["/images/client/1gSBrueeIOGPaTG6-jYQj5kTwrv8aUexr_DSC07008.jpg"],
   },
   robots: {
     index: true,
@@ -92,6 +106,26 @@ export const metadata: Metadata = {
   manifest: "/site.webmanifest",
 };
 
+const photographerJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Photographer",
+  name: "Bhavinesh Bharathan Photography",
+  url: "https://www.bhavineshbharathan.com",
+  telephone: "+919544885698",
+  email: "bhavineshbharathan@gmail.com",
+  image:
+    "https://www.bhavineshbharathan.com/images/client/1gSBrueeIOGPaTG6-jYQj5kTwrv8aUexr_DSC07008.jpg",
+  areaServed: [
+    { "@type": "State", name: "Kerala" },
+    { "@type": "Country", name: "India" },
+    { "@type": "Place", name: "Worldwide" },
+  ],
+  sameAs: [
+    "https://instagram.com/bhavinesh_bharathan",
+    "https://youtube.com/@bhavinesh_bharathan?si=koxylJ8cPVBQS2K8",
+  ],
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -103,6 +137,10 @@ export default function RootLayout({
       className={`${cormorant.variable} ${outfit.variable} ${inter.variable} ${playfair.variable}`}
     >
       <body className="bg-primary text-[#e8e4df] antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(photographerJsonLd) }}
+        />
         <CursorProvider>
           <LenisProvider>
             <LoadingScreen />

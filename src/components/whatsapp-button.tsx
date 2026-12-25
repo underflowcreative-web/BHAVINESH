@@ -7,7 +7,7 @@ import { useCursor } from '@/hooks/use-cursor';
 const PHONE_NUMBER = '919544885698';
 
 const PREFILLED_MESSAGE =
-  'Hi Bhavinesh, I visited your website and would love to enquire about wedding photography. Please share your availability and package details.';
+  'Hi Bhavinesh, we visited your website and would love to enquire about wedding photography. Please share your availability and collection details.';
 
 export function WhatsAppButton() {
   const [visible, setVisible] = useState(false);

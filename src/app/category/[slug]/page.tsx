@@ -108,7 +108,7 @@ export default function CategoryPage() {
                   whileHover={{ scale: 1.02 }}
                   transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
                 />
-                <span className="view-badge" aria-hidden="true">VIEW</span>
+                <span className="view-badge" aria-hidden="true">View</span>
                 <div className="portfolio-image-label">
                   <span className="text-label text-[#e8e4df]">{category.name}</span>
                 </div>
@@ -128,9 +128,9 @@ export default function CategoryPage() {
               onClick={() => setVisibleCount((prev) => Math.min(prev + INITIAL_BATCH, images.length))}
               onMouseEnter={() => setCursorVariant("button")}
               onMouseLeave={() => setCursorVariant("default")}
-              className="uppercase tracking-[0.22em] font-heading text-xs border border-[#8B7355]/55 bg-[#8B7355]/10 hover:bg-[#8B7355] text-[#e8e4df] hover:text-white px-8 py-3.5 transition-all duration-300 rounded-sm inline-flex items-center gap-3 min-h-[46px] cursor-pointer focus:outline-none focus-visible:ring-1 focus-visible:ring-[#8B7355]"
+              className="tracking-[0.12em] font-heading text-xs sm:text-[13px] border border-[#8B7355]/55 bg-[#8B7355]/10 hover:bg-[#8B7355] text-[#e8e4df] hover:text-white px-8 py-3.5 transition-all duration-300 rounded-sm inline-flex items-center gap-3 min-h-[46px] cursor-pointer focus:outline-none focus-visible:ring-1 focus-visible:ring-[#8B7355]"
             >
-              <span>Load More Photographs</span>
+              <span>Load more photographs</span>
               <span className="text-[10px] font-mono opacity-80">
                 (+{Math.min(INITIAL_BATCH, images.length - visibleImages.length)})
               </span>
@@ -155,19 +155,19 @@ export default function CategoryPage() {
               href="/#contact"
               onMouseEnter={() => setCursorVariant('button')}
               onMouseLeave={() => setCursorVariant('default')}
-              className="uppercase tracking-[0.2em] sm:tracking-[0.22em] font-heading text-xs bg-[#8B7355] hover:bg-[#8B7355]/80 text-white px-7 sm:px-8 py-3.5 transition-all duration-300 rounded-sm font-medium inline-flex items-center justify-center gap-2 min-h-[46px]"
+              className="tracking-[0.12em] font-heading text-xs sm:text-[13px] bg-[#8B7355] hover:bg-[#8B7355]/80 text-white px-7 sm:px-8 py-3.5 transition-all duration-300 rounded-sm font-medium inline-flex items-center justify-center gap-2 min-h-[46px]"
             >
-              <span>Enquire Now</span>
-              <span>→</span>
+              <span>Enquire now</span>
+              <span aria-hidden="true">&rarr;</span>
             </a>
             <a
               href="/#contact"
               onMouseEnter={() => setCursorVariant('button')}
               onMouseLeave={() => setCursorVariant('default')}
-              className="uppercase tracking-[0.2em] sm:tracking-[0.22em] font-heading text-xs border border-white/20 hover:border-[#8B7355] text-[#e8e4df] hover:text-[#8B7355] px-7 sm:px-8 py-3.5 transition-all duration-300 rounded-sm inline-flex items-center justify-center gap-2 min-h-[46px]"
+              className="tracking-[0.12em] font-heading text-xs sm:text-[13px] border border-white/20 hover:border-[#8B7355] text-[#e8e4df] hover:text-[#8B7355] px-7 sm:px-8 py-3.5 transition-all duration-300 rounded-sm inline-flex items-center justify-center gap-2 min-h-[46px]"
             >
-              <span>Book a Session</span>
-              <span>→</span>
+              <span>Book a session</span>
+              <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
         </div>

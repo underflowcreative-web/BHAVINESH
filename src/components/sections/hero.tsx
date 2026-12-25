@@ -60,6 +60,9 @@ export function Hero() {
           <img
             src={heroImages[currentIndex]}
             alt={`Hero background ${currentIndex + 1}`}
+            fetchPriority={currentIndex === 0 ? 'high' : 'auto'}
+            loading={currentIndex === 0 ? 'eager' : 'lazy'}
+            decoding="async"
             className="h-full w-full object-cover"
           />
         </motion.div>
@@ -108,7 +111,7 @@ export function Hero() {
 
               {/* Soft Off-white Readability Paragraph */}
               <p className="text-xs sm:text-[13.5px] font-body font-light text-[#c2bbae]/80 leading-relaxed sm:leading-loose max-w-md tracking-wide">
-                Preserving emotions and timeless narratives across Kerala, India, and worldwide destination locations.
+                Preserving emotions and timeless narratives in Kerala, across India, and at destinations worldwide.
               </p>
             </motion.div>
 
@@ -122,17 +125,17 @@ export function Hero() {
                 href="#contact"
                 onMouseEnter={() => setCursorVariant('button')}
                 onMouseLeave={() => setCursorVariant('default')}
-                className="uppercase tracking-[0.22em] font-heading text-xs border border-white/20 hover:border-[#8B7355] px-6 sm:px-7 py-3.5 transition-all duration-300 text-[#e8e4df] hover:text-[#8B7355] text-center justify-center flex items-center min-h-[44px]"
+                className="tracking-[0.14em] font-heading text-xs sm:text-[13px] border border-white/25 hover:border-[#8B7355] px-6 sm:px-7 py-3.5 transition-all duration-300 text-[#e8e4df] hover:text-[#8B7355] text-center justify-center flex items-center min-h-[44px]"
               >
-                BOOK A SESSION
+                Book a session
               </a>
               <a
                 href="#contact"
                 onMouseEnter={() => setCursorVariant('button')}
                 onMouseLeave={() => setCursorVariant('default')}
-                className="uppercase tracking-[0.22em] font-heading text-xs bg-[#8B7355] hover:bg-[#8B7355]/80 px-6 sm:px-7 py-3.5 transition-all duration-300 text-white text-center justify-center flex items-center min-h-[44px]"
+                className="tracking-[0.14em] font-heading text-xs sm:text-[13px] bg-[#8B7355] hover:bg-[#8B7355]/80 px-6 sm:px-7 py-3.5 transition-all duration-300 text-white text-center justify-center flex items-center min-h-[44px]"
               >
-                ENQUIRE NOW
+                Enquire now
               </a>
             </motion.div>
           </div>

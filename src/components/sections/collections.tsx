@@ -53,7 +53,7 @@ export function Collections() {
             <div className="h-[1px] w-20 sm:w-32 bg-[#8B7355]" />
 
             <p className="text-xs sm:text-base font-body font-light text-[#c2bbae]/90 leading-relaxed sm:leading-loose max-w-2xl tracking-wide pt-1">
-              Every celebration is a unique story waiting to be told. Explore our signature photography experiences—each designed with discreet coverage, artistic precision, and heirloom physical deliverables.
+              Every celebration is a unique story waiting to be told. Explore our signature photography experiences — designed with discreet coverage, artistic precision, and heirloom deliverables.
             </p>
           </div>
         </div>
@@ -169,10 +169,10 @@ export function Collections() {
                     onClick={() => handleEnquire(item.title, item.eventTypeOption)}
                     onMouseEnter={() => setCursorVariant('button')}
                     onMouseLeave={() => setCursorVariant('default')}
-                    className="w-full sm:w-auto sm:ml-auto uppercase tracking-[0.2em] sm:tracking-[0.22em] font-heading text-xs sm:text-sm border border-[#8B7355]/50 hover:border-[#8B7355] bg-[#8B7355]/10 hover:bg-[#8B7355] text-white hover:text-primary px-6 sm:px-8 py-3.5 sm:py-4 transition-all duration-300 rounded-sm font-medium inline-flex items-center justify-center gap-3 group/btn min-h-[46px]"
+                    className="w-full sm:w-auto sm:ml-auto tracking-[0.12em] font-heading text-xs sm:text-sm border border-[#8B7355]/50 hover:border-[#8B7355] bg-[#8B7355]/10 hover:bg-[#8B7355] text-white hover:text-primary px-6 sm:px-8 py-3.5 sm:py-4 transition-all duration-300 rounded-sm font-medium inline-flex items-center justify-center gap-2.5 group/btn min-h-[46px] cursor-pointer"
                   >
                     <span>{item.ctaText}</span>
-                    <span className="group-hover/btn:translate-x-1 transition-transform duration-300">→</span>
+                    <span className="group-hover/btn:translate-x-1 transition-transform duration-300" aria-hidden="true">&rarr;</span>
                   </button>
                 </div>
               </div>
@@ -227,11 +227,53 @@ export function Collections() {
                 onClick={() => handleEnquire(preWeddingCard.title, preWeddingCard.eventTypeOption)}
                 onMouseEnter={() => setCursorVariant('button')}
                 onMouseLeave={() => setCursorVariant('default')}
-                className="w-full sm:w-auto sm:ml-auto uppercase tracking-[0.2em] sm:tracking-[0.22em] font-heading text-xs sm:text-sm bg-[#8B7355] hover:bg-[#8B7355]/80 text-white px-6 sm:px-9 py-3.5 sm:py-4 transition-all duration-300 rounded-sm font-medium inline-flex items-center justify-center gap-3 shadow-lg min-h-[46px]"
+                className="w-full sm:w-auto sm:ml-auto tracking-[0.12em] font-heading text-xs sm:text-sm bg-[#8B7355] hover:bg-[#8B7355]/80 text-white px-6 sm:px-9 py-3.5 sm:py-4 transition-all duration-300 rounded-sm font-medium inline-flex items-center justify-center gap-2.5 shadow-lg min-h-[46px] cursor-pointer"
               >
                 <span>{preWeddingCard.ctaText}</span>
-                <span>→</span>
+                <span aria-hidden="true">&rarr;</span>
               </button>
+            </div>
+          </div>
+        </ScrollReveal>
+
+        {/* Compact Verified Non-Price Collection Comparison */}
+        <ScrollReveal delay={0.15}>
+          <div className="pt-4 sm:pt-8">
+            <h3 className="font-display text-2xl sm:text-3xl text-white font-light mb-2">
+              Compare collections
+            </h3>
+            <p className="text-xs sm:text-sm font-body font-light text-stone/75 mb-6">
+              An overview of verified coverage, team size, and deliverables across our five signature wedding collections.
+            </p>
+            <div className="overflow-x-auto border border-white/10 rounded-sm bg-[#080808]">
+              <table className="w-full min-w-[640px] text-left border-collapse text-xs sm:text-sm font-body">
+                <thead>
+                  <tr className="border-b border-white/10 text-stone/70 font-heading text-[11px] uppercase tracking-[0.16em]">
+                    <th className="py-4 px-5 font-medium">Collection</th>
+                    <th className="py-4 px-5 font-medium">Coverage</th>
+                    <th className="py-4 px-5 font-medium">Team</th>
+                    <th className="py-4 px-5 font-medium">Key inclusions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {collectionsData.map((col) => (
+                    <tr key={col.id} className="border-b border-white/5 last:border-b-0 align-top">
+                      <td className="py-4 px-5 text-white font-medium whitespace-nowrap">
+                        {col.title}
+                      </td>
+                      <td className="py-4 px-5 text-[#e8e4df]/80 font-light">
+                        {col.coverage.join(', ')}
+                      </td>
+                      <td className="py-4 px-5 text-[#e8e4df]/80 font-light">
+                        {col.team.join(', ')}
+                      </td>
+                      <td className="py-4 px-5 text-[#e8e4df]/80 font-light">
+                        {col.includes.join(', ')}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </div>
         </ScrollReveal>

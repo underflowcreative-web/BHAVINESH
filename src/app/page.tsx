@@ -5,6 +5,7 @@ import { PortfolioCategories } from "@/components/sections/portfolio-categories"
 import { Services } from "@/components/sections/services";
 import { Testimonials } from "@/components/sections/testimonials";
 import { Collections } from "@/components/sections/collections";
+import { Process } from "@/components/sections/process";
 import { FAQ } from "@/components/sections/faq";
 import { PreFooterCTA } from "@/components/sections/pre-footer-cta";
 import { Contact } from "@/components/sections/contact";
@@ -37,6 +38,8 @@ export default function Home() {
       <SectionDivider variant="number" content="06" />
 
       <Collections />
+
+      <Process />
 
       <FAQ />
 

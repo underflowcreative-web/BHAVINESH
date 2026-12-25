@@ -108,7 +108,7 @@ export function FeaturedWork() {
 
           <div className="relative z-10 max-w-md pb-1 md:pb-2">
             <p className="text-xs sm:text-sm font-body font-light text-stone/80 leading-relaxed tracking-wide">
-              Every frame tells a story. Explore a curated selection from{' '}
+              Explore a curated selection from{' '}
               <span className="text-[#8B7355] font-normal">{portfolioImages.length} photographs</span> across{' '}
               <span className="text-[#8B7355] font-normal">{categories.length} photography categories</span>.
             </p>
@@ -204,7 +204,7 @@ export function FeaturedWork() {
                   loading={index < 4 ? 'eager' : 'lazy'}
                   decoding="async"
                 />
-                <span className="view-badge" aria-hidden="true">VIEW</span>
+                <span className="view-badge" aria-hidden="true">View</span>
                 <div className="portfolio-image-label">
                   <span className="text-label text-[#e8e4df]">{catName}</span>
                 </div>
@@ -228,9 +228,9 @@ export function FeaturedWork() {
               onClick={handleLoadMore}
               onMouseEnter={() => setCursorVariant('button')}
               onMouseLeave={() => setCursorVariant('default')}
-              className="uppercase tracking-[0.22em] font-heading text-xs border border-[#8B7355]/55 bg-[#8B7355]/10 hover:bg-[#8B7355] text-[#e8e4df] hover:text-white px-8 py-3.5 transition-all duration-300 rounded-sm inline-flex items-center gap-3 min-h-[46px] cursor-pointer focus:outline-none focus-visible:ring-1 focus-visible:ring-[#8B7355]"
+              className="tracking-[0.12em] font-heading text-xs sm:text-[13px] border border-[#8B7355]/55 bg-[#8B7355]/10 hover:bg-[#8B7355] text-[#e8e4df] hover:text-white px-8 py-3.5 transition-all duration-300 rounded-sm inline-flex items-center gap-3 min-h-[46px] cursor-pointer focus:outline-none focus-visible:ring-1 focus-visible:ring-[#8B7355]"
             >
-              <span>Load More Photographs</span>
+              <span>Load more photographs</span>
               <span className="text-[10px] font-mono opacity-80">
                 (+{Math.min(LOAD_MORE_STEP, remainingCount)})
               </span>
@@ -243,9 +243,9 @@ export function FeaturedWork() {
               onClick={handleShowLess}
               onMouseEnter={() => setCursorVariant('button')}
               onMouseLeave={() => setCursorVariant('default')}
-              className="uppercase tracking-[0.22em] font-heading text-xs border border-white/15 hover:border-[#8B7355]/60 text-stone hover:text-white px-6 py-3.5 transition-all duration-300 rounded-sm min-h-[46px] cursor-pointer focus:outline-none focus-visible:ring-1 focus-visible:ring-[#8B7355]"
+              className="tracking-[0.12em] font-heading text-xs sm:text-[13px] border border-white/15 hover:border-[#8B7355]/60 text-stone hover:text-white px-6 py-3.5 transition-all duration-300 rounded-sm min-h-[46px] cursor-pointer focus:outline-none focus-visible:ring-1 focus-visible:ring-[#8B7355]"
             >
-              Show Curated {INITIAL_BATCH}
+              Show curated {INITIAL_BATCH}
             </button>
           )}
         </div>

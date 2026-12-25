@@ -10,7 +10,8 @@ const desktopNavLinks = [
   { label: "Work", href: "/#portfolio" },
   { label: "Services", href: "/#services" },
   { label: "Packages", href: "/#collections" },
-  { label: "FAQ", href: "/#faq" },
+  { label: "About", href: "/#about" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 const menuItems = [
@@ -19,9 +20,11 @@ const menuItems = [
   { label: "Categories", href: "/#categories" },
   { label: "Services", href: "/#services" },
   { label: "Packages", href: "/#collections" },
+  { label: "Process", href: "/#process" },
+  { label: "About", href: "/#about" },
   { label: "Testimonials", href: "/#testimonials" },
   { label: "FAQ", href: "/#faq" },
-  { label: "Book Now", href: "/#contact" },
+  { label: "Book now", href: "/#contact" },
   { label: "Instagram", href: "https://instagram.com/bhavinesh_bharathan", external: true },
 ];
 
@@ -110,9 +113,9 @@ export function Navigation() {
             href="/#contact"
             onMouseEnter={() => setCursorVariant("button")}
             onMouseLeave={() => setCursorVariant("default")}
-            className="hidden sm:inline-flex items-center justify-center uppercase tracking-[0.2em] font-heading text-[10.5px] lg:text-[11px] bg-[#8B7355] hover:bg-[#8B7355]/85 text-white px-4 lg:px-5 py-2.5 rounded-sm transition-all duration-300 min-h-[38px] whitespace-nowrap focus:outline-none focus-visible:ring-1 focus-visible:ring-white/60"
+            className="hidden sm:inline-flex items-center justify-center tracking-[0.12em] font-heading text-xs bg-[#8B7355] hover:bg-[#8B7355]/85 text-white px-4 lg:px-5 py-2.5 rounded-sm transition-all duration-300 min-h-[38px] whitespace-nowrap focus:outline-none focus-visible:ring-1 focus-visible:ring-white/60"
           >
-            Book Now
+            Book now
           </Link>
 
           {/* Hamburger */}

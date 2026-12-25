@@ -34,7 +34,7 @@ export const categories: Category[] = [
   {
     "slug": "pre-wedding",
     "name": "Pre-Wedding",
-    "description": "Intimate, romantic couple portraits amidst Kerala natural landscapes and luxury architectural venues.",
+    "description": "Intimate, romantic couple portraits amidst Kerala’s natural landscapes and luxury architectural venues.",
     "coverImage": "/images/client/1-iqsBARTBUeI_hgFsg_dTa7PtIUTOLMm_DSC03476.JPG",
     "count": 109
   },
@@ -62,7 +62,7 @@ export const categories: Category[] = [
   {
     "slug": "drone",
     "name": "Drone Photography",
-    "description": "Breathtaking 4K aerial cinematography capturing expansive wedding venues, Kerala backwaters, and dramatic landscapes.",
+    "description": "Breathtaking 4K aerial cinematography capturing expansive wedding venues, Kerala’s backwaters, and dramatic landscapes.",
     "coverImage": "/images/client/13raco9wylNr52UOf7BECxzl03N6VGXf5_DJI_0262.jpg",
     "count": 23
   },
@@ -3659,7 +3659,7 @@ export const portfolioImages: PortfolioImage[] = [
   {
     "id": "photo-398",
     "src": "/images/client/1pbyvFXJf2JIsqw9Ec58sGPpErRTKevfZ_DSC06999.jpg",
-    "alt": "Bhavinesh Bharathan Photography - Wedding Photography 50",
+    "alt": "Traditional Kerala Kathakali and Mohiniyattam performers walking across a sunlit lawn",
     "category": "weddings",
     "featured": true,
     "width": 2400,
@@ -3668,7 +3668,7 @@ export const portfolioImages: PortfolioImage[] = [
   {
     "id": "photo-399",
     "src": "/images/client/1gSBrueeIOGPaTG6-jYQj5kTwrv8aUexr_DSC07008.jpg",
-    "alt": "Bhavinesh Bharathan Photography - Wedding Photography 51",
+    "alt": "Wedding couple in traditional Kerala attire framed by Kathakali and Mohiniyattam performers under lush trees",
     "category": "weddings",
     "featured": true,
     "width": 2400,
@@ -3677,7 +3677,7 @@ export const portfolioImages: PortfolioImage[] = [
   {
     "id": "photo-400",
     "src": "/images/client/1Cwah-nhKV3wV1JfskvrY7CZfwQrz0LFW_DSC07024.jpg",
-    "alt": "Bhavinesh Bharathan Photography - Wedding Photography 52",
+    "alt": "Wedding couple holding hands beside Kerala’s backwaters with Kathakali and Mohiniyattam performers",
     "category": "weddings",
     "featured": true,
     "width": 2400,
@@ -3731,7 +3731,7 @@ export const portfolioImages: PortfolioImage[] = [
   {
     "id": "photo-406",
     "src": "/images/client/1Yt6CW2GVcNtG9oBLsVFfzPoNuIMJAjyN_DSC07059.jpg",
-    "alt": "Bhavinesh Bharathan Photography - Wedding Photography 58",
+    "alt": "Wedding couple standing between Kathakali performers by the backwaters with palms behind them",
     "category": "weddings",
     "featured": false,
     "width": 2400,
@@ -3776,7 +3776,7 @@ export const portfolioImages: PortfolioImage[] = [
   {
     "id": "photo-411",
     "src": "/images/client/1in51GpYNUyn_de6B9HgTEZ0Hbn4t2z1o_DSC07098.jpg",
-    "alt": "Bhavinesh Bharathan Photography - Wedding Photography 63",
+    "alt": "Candid wedding portrait with Kathakali performers framed beside the couple",
     "category": "weddings",
     "featured": false,
     "width": 2400,
@@ -3812,7 +3812,7 @@ export const portfolioImages: PortfolioImage[] = [
   {
     "id": "photo-415",
     "src": "/images/client/11gFgqF1pwbxe22I4vVF_Ac5vATs9-6-v_DSC07167.jpg",
-    "alt": "Bhavinesh Bharathan Photography - Wedding Photography 67",
+    "alt": "Bride wearing traditional Kerala wedding attire smiling between thalam bearers and Kathakali performers",
     "category": "weddings",
     "featured": true,
     "width": 2400,
@@ -3821,7 +3821,7 @@ export const portfolioImages: PortfolioImage[] = [
   {
     "id": "photo-416",
     "src": "/images/client/1hHLPep4KKlxA05kY9-5CeTuBRfV73XWF_DSC07177.jpg",
-    "alt": "Bhavinesh Bharathan Photography - Wedding Photography 68",
+    "alt": "Smiling bride in silk saree standing beneath a floral arch with traditional performers and guests",
     "category": "weddings",
     "featured": true,
     "width": 2400,
@@ -3830,7 +3830,7 @@ export const portfolioImages: PortfolioImage[] = [
   {
     "id": "photo-417",
     "src": "/images/client/1j3bxoJMfUBxSw9fQ_PHklGa772uw1UlJ_DSC07209.jpg",
-    "alt": "Bhavinesh Bharathan Photography - Wedding Photography 69",
+    "alt": "Bride framed under a floral canopy surrounded by Kathakali and Mohiniyattam dancers in motion",
     "category": "weddings",
     "featured": false,
     "width": 2400,
@@ -3902,7 +3902,7 @@ export const portfolioImages: PortfolioImage[] = [
   {
     "id": "photo-425",
     "src": "/images/client/1Mj5plVsQ7JVLNzkHt2oLJNpX0Ej-N1_p_DSC07544.jpg",
-    "alt": "Bhavinesh Bharathan Photography - Wedding Photography 77",
+    "alt": "Wedding couple celebrating beneath a floral mandapam surrounded by family, Kathakali, and Mohiniyattam performers",
     "category": "weddings",
     "featured": true,
     "width": 2400,
@@ -3992,7 +3992,7 @@ export const portfolioImages: PortfolioImage[] = [
   {
     "id": "photo-435",
     "src": "/images/client/1RfUm5ffIpIvxV4ZOsg4H-AuX3g7N3oag_DSC07862.jpg",
-    "alt": "Bhavinesh Bharathan Photography - Wedding Photography 87",
+    "alt": "Wedding couple standing together beneath hanging jasmine and pink floral decorations",
     "category": "weddings",
     "featured": false,
     "width": 2400,
@@ -4001,7 +4001,7 @@ export const portfolioImages: PortfolioImage[] = [
   {
     "id": "photo-436",
     "src": "/images/client/1HzD9Kub0ni9CIgIWrWKnyKWgEZ_xp_FK_DSC07879.jpg",
-    "alt": "Bhavinesh Bharathan Photography - Wedding Photography 88",
+    "alt": "Close-up wedding couple portrait under floral decorations overlooking the backwaters",
     "category": "weddings",
     "featured": false,
     "width": 2400,
@@ -4010,7 +4010,7 @@ export const portfolioImages: PortfolioImage[] = [
   {
     "id": "photo-437",
     "src": "/images/client/15QRgTsSu4U5BIJvpFIGqtY-9UYp4hmjO_DSC07904.jpg",
-    "alt": "Bhavinesh Bharathan Photography - Wedding Photography 89",
+    "alt": "Wide view of wedding couple holding hands under a lakeside floral mandapam framed by palm trees",
     "category": "weddings",
     "featured": false,
     "width": 2400,
@@ -4019,7 +4019,7 @@ export const portfolioImages: PortfolioImage[] = [
   {
     "id": "photo-438",
     "src": "/images/client/1DWSPkUQJrkYnfByy2xNprt37NuNekyCr_DSC07912.jpg",
-    "alt": "Bhavinesh Bharathan Photography - Wedding Photography 90",
+    "alt": "Wedding couple smiling at each other beneath a lakeside floral mandapam",
     "category": "weddings",
     "featured": false,
     "width": 2400,

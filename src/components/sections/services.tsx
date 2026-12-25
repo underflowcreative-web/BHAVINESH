@@ -23,7 +23,7 @@ export function Services() {
             04 / Services
           </span>
           <h2 className="text-section-title">
-            <span className="block">What I</span>
+            <span className="block">What We</span>
             <span className="block text-stone">Offer</span>
           </h2>
         </div>
@@ -54,7 +54,7 @@ export function Services() {
                       className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 hover:scale-105"
                       loading="lazy"
                     />
-                    <span className="view-badge">VIEW</span>
+                    <span className="view-badge" aria-hidden="true">View</span>
                   </div>
                 </div>
                 
@@ -65,11 +65,11 @@ export function Services() {
                     
                     <a 
                       href="#contact" 
-                      className="text-label hover:text-bronze transition-colors flex items-center gap-2 group nav-link-premium min-h-[44px]"
+                      className="text-label tracking-[0.14em] normal-case text-sm hover:text-bronze transition-colors flex items-center gap-2 group nav-link-premium min-h-[44px]"
                       onMouseEnter={() => setCursorVariant('link')}
                       onMouseLeave={() => setCursorVariant('default')}
                     >
-                      Enquire Now <span className="transform group-hover:translate-x-1 transition-transform" aria-hidden="true">&rarr;</span>
+                      Enquire now <span className="transform group-hover:translate-x-1 transition-transform" aria-hidden="true">&rarr;</span>
                     </a>
                   </div>
                 </div>

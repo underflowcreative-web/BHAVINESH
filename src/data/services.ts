@@ -17,7 +17,7 @@ export const services: Service[] = [
   {
     id: 's-2',
     title: 'Pre-Wedding Romance',
-    description: 'Intimate, cinematic couple portraits amidst Kerala natural landscapes, heritage backwaters, and luxury architectural venues.',
+    description: 'Intimate, cinematic couple portraits amidst Kerala’s natural landscapes, heritage backwaters, and luxury architectural venues.',
     image: '/images/client/1-iqsBARTBUeI_hgFsg_dTa7PtIUTOLMm_DSC03476.JPG',
     slug: 'pre-wedding',
   },
@@ -38,14 +38,14 @@ export const services: Service[] = [
   {
     id: 's-5',
     title: 'Drone & Aerial Cinematography',
-    description: 'Breathtaking 4K aerial perspectives providing scale and context. Ideal for grand venues, Kerala backwaters, and overhead perspectives.',
+    description: 'Breathtaking 4K aerial perspectives providing scale and context. Ideal for grand venues, Kerala’s backwaters, and overhead perspectives.',
     image: '/images/client/1EPAIlfINCyW1_j32N_ztY9OH0o7Bsast_DJI_0221.jpg',
     slug: 'drone-photography',
   },
   {
     id: 's-6',
     title: 'Film & Analog Artistry',
-    description: 'The authentic charm of analog film. Perfect for those who appreciate nostalgic grain, organic textures, and deliberate pacing.',
+    description: 'It captures the authentic charm of analog film. Perfect for those who appreciate nostalgic grain, organic textures, and deliberate pacing.',
     image: '/images/client/1Yz28qZ6_tfdW1Tb3GldMXUIfjsEhT46V_DSC00027.JPG',
     slug: 'film-photography',
   },

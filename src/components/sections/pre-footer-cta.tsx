@@ -28,19 +28,19 @@ export function PreFooterCTA() {
               href="#contact"
               onMouseEnter={() => setCursorVariant('button')}
               onMouseLeave={() => setCursorVariant('default')}
-              className="uppercase tracking-[0.2em] sm:tracking-[0.22em] font-heading text-xs bg-[#8B7355] hover:bg-[#8B7355]/80 text-white px-7 sm:px-9 py-3.5 sm:py-4 transition-all duration-300 rounded-sm font-medium inline-flex items-center justify-center gap-3 min-h-[46px]"
+              className="tracking-[0.12em] font-heading text-xs sm:text-[13px] bg-[#8B7355] hover:bg-[#8B7355]/80 text-white px-7 sm:px-9 py-3.5 sm:py-4 transition-all duration-300 rounded-sm font-medium inline-flex items-center justify-center gap-2.5 min-h-[46px]"
             >
-              <span>Enquire Now</span>
-              <span>→</span>
+              <span>Enquire now</span>
+              <span aria-hidden="true">&rarr;</span>
             </a>
             <a
               href="#contact"
               onMouseEnter={() => setCursorVariant('button')}
               onMouseLeave={() => setCursorVariant('default')}
-              className="uppercase tracking-[0.2em] sm:tracking-[0.22em] font-heading text-xs border border-white/20 hover:border-[#8B7355] text-[#e8e4df] hover:text-[#8B7355] px-7 sm:px-9 py-3.5 sm:py-4 transition-all duration-300 rounded-sm inline-flex items-center justify-center gap-3 min-h-[46px]"
+              className="tracking-[0.12em] font-heading text-xs sm:text-[13px] border border-white/20 hover:border-[#8B7355] text-[#e8e4df] hover:text-[#8B7355] px-7 sm:px-9 py-3.5 sm:py-4 transition-all duration-300 rounded-sm inline-flex items-center justify-center gap-2.5 min-h-[46px]"
             >
-              <span>Book a Session</span>
-              <span>→</span>
+              <span>Book a session</span>
+              <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
 
