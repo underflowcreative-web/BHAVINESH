@@ -9,7 +9,6 @@ import { Process } from "@/components/sections/process";
 import { FAQ } from "@/components/sections/faq";
 import { PreFooterCTA } from "@/components/sections/pre-footer-cta";
 import { Contact } from "@/components/sections/contact";
-import { Footer } from "@/components/sections/footer";
 import { SectionDivider } from "@/components/section-divider";
 
 export default function Home() {
@@ -46,8 +45,6 @@ export default function Home() {
       <PreFooterCTA />
 
       <Contact />
-
-      <Footer />
     </>
   );
 }

@@ -9,6 +9,7 @@ import { LoadingScreen } from "@/components/loading-screen";
 import { Navigation } from "@/components/navigation";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { FloatingEnquire } from "@/components/floating-enquire";
+import { Footer } from "@/components/sections/footer";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -106,23 +107,47 @@ export const metadata: Metadata = {
   manifest: "/site.webmanifest",
 };
 
-const photographerJsonLd = {
+const siteJsonLd = {
   "@context": "https://schema.org",
-  "@type": "Photographer",
-  name: "Bhavinesh Bharathan Photography",
-  url: "https://www.bhavineshbharathan.com",
-  telephone: "+919544885698",
-  email: "bhavineshbharathan@gmail.com",
-  image:
-    "https://www.bhavineshbharathan.com/images/client/1gSBrueeIOGPaTG6-jYQj5kTwrv8aUexr_DSC07008.jpg",
-  areaServed: [
-    { "@type": "State", name: "Kerala" },
-    { "@type": "Country", name: "India" },
-    { "@type": "Place", name: "Worldwide" },
-  ],
-  sameAs: [
-    "https://instagram.com/bhavinesh_bharathan",
-    "https://youtube.com/@bhavinesh_bharathan?si=koxylJ8cPVBQS2K8",
+  "@graph": [
+    {
+      "@type": "Photographer",
+      "@id": "https://www.bhavineshbharathan.com/#photographer",
+      name: "Bhavinesh Bharathan Photography",
+      url: "https://www.bhavineshbharathan.com",
+      telephone: "+919544885698",
+      email: "bhavineshbharathan@gmail.com",
+      image:
+        "https://www.bhavineshbharathan.com/images/client/1gSBrueeIOGPaTG6-jYQj5kTwrv8aUexr_DSC07008.jpg",
+      areaServed: [
+        { "@type": "State", name: "Kerala" },
+        { "@type": "Country", name: "India" },
+        { "@type": "Place", name: "Worldwide" },
+      ],
+      sameAs: [
+        "https://instagram.com/bhavinesh_bharathan",
+        "https://youtube.com/@bhavinesh_bharathan?si=koxylJ8cPVBQS2K8",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.bhavineshbharathan.com/#website",
+      name: "Bhavinesh Bharathan Photography",
+      url: "https://www.bhavineshbharathan.com",
+      publisher: {
+        "@id": "https://www.bhavineshbharathan.com/#photographer",
+      },
+      creator: {
+        "@type": "Organization",
+        name: "Underflow Creatives",
+        founder: {
+          "@type": "Person",
+          name: "Adhithyan Palakkal",
+        },
+        email: "underflow.creative@gmail.com",
+        sameAs: ["https://www.instagram.com/underflow.creatives/"],
+      },
+    },
   ],
 };
 
@@ -139,7 +164,7 @@ export default function RootLayout({
       <body className="bg-primary text-[#e8e4df] antialiased">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(photographerJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }}
         />
         <CursorProvider>
           <LenisProvider>
@@ -150,6 +175,7 @@ export default function RootLayout({
             <FloatingEnquire />
             <WhatsAppButton />
             <main>{children}</main>
+            <Footer />
           </LenisProvider>
         </CursorProvider>
       </body>

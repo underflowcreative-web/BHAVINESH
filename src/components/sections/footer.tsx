@@ -65,12 +65,34 @@ export function Footer() {
 
         {/* Copyright & Credit Line */}
         <ScrollReveal delay={0.4}>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-xs text-white/30 tracking-wider text-center border-t border-white/5 pt-6 sm:pt-8 px-4">
-            <span>© 2026 Bhavinesh Bharathan Photography. All rights reserved.</span>
-            <span className="hidden sm:inline text-white/10">|</span>
-            <span className="text-stone/40 font-light leading-relaxed">
-              Designed & Developed by <span className="text-stone/85 font-medium tracking-wide text-white/90">ADHITHYAN PALAKKAL</span> (<span className="text-stone/75 font-normal">UnderflowCreatives</span>) · <a href="mailto:underflow.creative@gmail.com" className="hover:text-bronze transition-colors text-stone/60 font-normal">underflow.creative@gmail.com</a>
+          <div className="flex flex-col items-center justify-center gap-2.5 text-center border-t border-white/5 pt-6 sm:pt-8 px-4">
+            <span className="text-xs text-[#e8e4df]/55 tracking-wider">
+              © 2026 Bhavinesh Bharathan Photography. All rights reserved.
             </span>
+            <p className="text-[11px] sm:text-xs text-stone/65 font-light tracking-wide leading-relaxed">
+              Website designed &amp; developed by{' '}
+              <span className="text-[#e8e4df]/85 font-normal">Adhithyan Palakkal</span>
+              {' · '}
+              <a
+                href="https://www.instagram.com/underflow.creatives/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#e8e4df]/85 hover:text-bronze transition-colors duration-300 underline underline-offset-4 decoration-white/15 hover:decoration-bronze/60"
+                onMouseEnter={() => setCursorVariant('link')}
+                onMouseLeave={() => setCursorVariant('default')}
+              >
+                Underflow Creatives
+              </a>
+              {' · '}
+              <a
+                href="mailto:underflow.creative@gmail.com"
+                className="text-stone/70 hover:text-bronze transition-colors duration-300"
+                onMouseEnter={() => setCursorVariant('link')}
+                onMouseLeave={() => setCursorVariant('default')}
+              >
+                underflow.creative@gmail.com
+              </a>
+            </p>
           </div>
         </ScrollReveal>
       </div>
